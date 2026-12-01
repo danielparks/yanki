@@ -35,7 +35,7 @@ jobs:
 
       - run: sudo apt-get update
       - run: sudo apt-get install -y ffmpeg
-      - uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7 # v10.2.0
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
       - run: uv python install
 
       - name: ruff format
@@ -52,10 +52,10 @@ jobs:
         if: ${{ !cancelled() }}
         shell: bash
 
-      - uses: crate-ci/typos@00f422f3b19c57bc6338715ebfe3316d38768461 # v1.50.3
+      - uses: crate-ci/typos@7f9d0819ca1c008ade73f4b41fa9d258d48f605b # v1.51.1
         if: ${{ !cancelled() }}
 
-      - uses: zizmorcore/zizmor-action@cc914d7f3750a2d13d75c7f184a1060aa0e9d482 # v0.6.4
+      - uses: zizmorcore/zizmor-action@53290badfa369cb0bf7ad16342cb62c2fa47ac7b # v0.8.0
         if: ${{ !cancelled() }}
         with:
           persona: pedantic
