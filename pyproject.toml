@@ -73,16 +73,16 @@ ignore = [
     "too-many-public-methods", # FIXME? Too many public methods.
     "too-many-return-statements", # I don’t care about too many returns.
     "magic-value-comparison", # “Magic” values often easier to understand without a CONSTANT.
-    "no-self-use", # Too many false positive (methods that don’t need `self`).
+    "unused-self", # Too many false positive (methods that don’t need `self`).
     "too-many-statements-in-try-clause", # Nothing wrong with a big `try` block.
-    "redefined-loop-name", # I like to shadow `for` loop variables.
+    "redefined-for-or-with-target", # I like to shadow `for` loop variables.
     "pytest-raises-too-broad",   # `pytest.raises(...)` is too broad: Too many false positives.
     "unnecessary-paren-on-raise-exception",  # Always use parentheses raising an exception for consistency.
     "suspicious-subprocess-import",    # I use `subprocess`.
     "subprocess-without-shell-equals-true",    # This seems to trigger on all calls to `subprocess.run`.
     "T20",     # We use `print()`.
     "TD",      # I prefer my FIXME format.
-    "raise-vanilla-args",  # It’s a lot more work to have separate error classes.
+    "raise-exception-with-message",  # It’s a lot more work to have separate error classes.
     "redundant-open-modes",   # I prefer to be explicit about opening files for reading.
 
     # I frequently use characters that trigger these lints like "’"  and "❯":
