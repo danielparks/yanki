@@ -18,7 +18,7 @@ classifiers = [
 dependencies = [
     "yt-dlp >=2026.7.4",
     "genanki >=0.13.1,<0.14",
-    "docutils>=0.21.2,<0.24",
+    "docutils>=0.23.1,<0.24",
     "ffmpeg-python >=0.2.0,<0.3",
     "colorlog >=6.9.0,<7.0",
     "click >=8.1.8,<9.0",
@@ -104,6 +104,8 @@ convention = "google"
 
 [tool.uv]
 exclude-newer = "30 days"
+# 2026-12-21 security upgrade
+exclude-newer-package = { docutils = false }
 
 [tool.hatch.build.targets.wheel]
 packages = ["yanki"]
