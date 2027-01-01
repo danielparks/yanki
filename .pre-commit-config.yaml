@@ -27,13 +27,13 @@ repos:
       - id: ruff-format
         args: ["--check"]
   - repo: https://github.com/crate-ci/typos
-    rev: v1.53.0
+    rev: v1.54.0
     hooks:
       - id: typos
         args: []
         exclude: '^asl/summary[.]txt$'
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.33.1
+    rev: v1.34.0
     hooks:
       - id: zizmor
         args:
